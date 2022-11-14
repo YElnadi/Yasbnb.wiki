@@ -1,2 +1,1 @@
-Welcome to the AirBNB_Project wiki!
-![Screen Shot 2022-10-19 at 2 27 37 PM](https://user-images.githubusercontent.com/103335728/196809268-e8b31d05-f29e-414a-88f5-04b8293f16ca.png)
+![airbnb-db](https://user-images.githubusercontent.com/103335728/201579540-66d20c69-0af9-4009-985a-5496c007009e.jpeg)
