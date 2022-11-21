@@ -1,3 +1,4 @@
+```
 redux store is the store that holds all the data about spots, reviews, and other features like bookings.
 store = {
 //the store has the session user data, it all holds all information about logged in users and their credentials.
@@ -42,3 +43,4 @@ store = {
       optionalOrderedList: [],
     },
   }
+```
